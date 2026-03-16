@@ -1,10 +1,7 @@
 class Solution {
-public:
-    bool isMatch(string s, string p) {
-        regex b(p);
-        if(regex_match(s,b)){
-            return true;
-        }
-        return false;
+
+    public boolean isMatch(String s, String p) {
+        return s.matches(p);
     }
-};
+
+}
