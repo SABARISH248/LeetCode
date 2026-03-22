@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/SABARISH5099/LeetCode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/SABARISH5099/LeetCode/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/SABARISH5099/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0053-maximum-subarray](https://github.com/SABARISH5099/LeetCode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SABARISH5099/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/SABARISH5099/LeetCode/tree/master/0134-gas-station) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/SABARISH5099/LeetCode/tree/master/0010-regular-expression-matching) |
+| [0014-longest-common-prefix](https://github.com/SABARISH5099/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0389-find-the-difference](https://github.com/SABARISH5099/LeetCode/tree/master/0389-find-the-difference) |
 ## Recursion
 |  |
@@ -101,4 +103,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/SABARISH5099/LeetCode/tree/master/0070-climbing-stairs) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/SABARISH5099/LeetCode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
