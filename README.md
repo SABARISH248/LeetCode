@@ -123,4 +123,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/SABARISH5099/LeetCode/tree/master/0101-symmetric-tree) |
+## Database
+|  |
+| ------- |
+| [0182-duplicate-emails](https://github.com/SABARISH5099/LeetCode/tree/master/0182-duplicate-emails) |
 <!---LeetCode Topics End-->
