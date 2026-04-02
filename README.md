@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SABARISH5099/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/SABARISH5099/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0496-next-greater-element-i](https://github.com/SABARISH5099/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0877-stone-game](https://github.com/SABARISH5099/LeetCode/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/SABARISH5099/LeetCode/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/SABARISH5099/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/SABARISH5099/LeetCode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/SABARISH5099/LeetCode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SABARISH5099/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0877-stone-game](https://github.com/SABARISH5099/LeetCode/tree/master/0877-stone-game) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/SABARISH5099/LeetCode/tree/master/0070-climbing-stairs) |
+| [0877-stone-game](https://github.com/SABARISH5099/LeetCode/tree/master/0877-stone-game) |
 | [2396-strictly-palindromic-number](https://github.com/SABARISH5099/LeetCode/tree/master/2396-strictly-palindromic-number) |
 ## Memoization
 |  |
@@ -142,4 +145,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2396-strictly-palindromic-number](https://github.com/SABARISH5099/LeetCode/tree/master/2396-strictly-palindromic-number) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/SABARISH5099/LeetCode/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
