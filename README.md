@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SABARISH5099/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/SABARISH5099/LeetCode/tree/master/0134-gas-station) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SABARISH5099/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/SABARISH5099/LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/SABARISH5099/LeetCode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/SABARISH5099/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0496-next-greater-element-i](https://github.com/SABARISH5099/LeetCode/tree/master/0496-next-greater-element-i) |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/SABARISH5099/LeetCode/tree/master/0001-two-sum) |
 | [0142-linked-list-cycle-ii](https://github.com/SABARISH5099/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/SABARISH5099/LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/SABARISH5099/LeetCode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/SABARISH5099/LeetCode/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/SABARISH5099/LeetCode/tree/master/0496-next-greater-element-i) |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/SABARISH5099/LeetCode/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/SABARISH5099/LeetCode/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/SABARISH5099/LeetCode/tree/master/0169-majority-element) |
 ## Greedy
 |  |
 | ------- |
@@ -74,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/SABARISH5099/LeetCode/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/SABARISH5099/LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/SABARISH5099/LeetCode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/SABARISH5099/LeetCode/tree/master/0389-find-the-difference) |
 | [0881-boats-to-save-people](https://github.com/SABARISH5099/LeetCode/tree/master/0881-boats-to-save-people) |
@@ -188,4 +192,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/SABARISH5099/LeetCode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/SABARISH5099/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
