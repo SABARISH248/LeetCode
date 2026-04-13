@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/SABARISH5099/LeetCode/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/SABARISH5099/LeetCode/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/SABARISH5099/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
+| [1848-minimum-distance-to-the-target-element](https://github.com/SABARISH5099/LeetCode/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SABARISH5099/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2404-most-frequent-even-element](https://github.com/SABARISH5099/LeetCode/tree/master/2404-most-frequent-even-element) |
 ## Hash Table
