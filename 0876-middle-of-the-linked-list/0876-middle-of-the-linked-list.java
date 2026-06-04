@@ -1,17 +1,28 @@
+/**
+ * Definition for singly-linked list.
+ * public class ListNode {
+ *     int val;
+ *     ListNode next;
+ *     ListNode() {}
+ *     ListNode(int val) { this.val = val; }
+ *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
+ * }
+ */
 class Solution {
     public ListNode middleNode(ListNode head) {
-        // Create a built-in Java ArrayList to store the nodes
-        ArrayList<ListNode> list = new ArrayList<>();
-        
-        // 1. Manually add nodes to the ArrayList
-        ListNode current = head;
-        while (current != null) {
-            list.add(current);
-            current = current.next;
+        ListNode temp= head;
+        int c=0;
+        while(temp!=null){
+            temp=temp.next;
+            c++;
         }
+        int mid =c/2;
+        temp=head;
+        while(mid>0){
+             temp=temp.next;
+             mid--;
+            }
         
-        // 2. Use built-in .get() and .size() to find the middle
-        // The middle index is size / 2
-        return list.get(list.size() / 2);
+        return temp;
     }
 }
