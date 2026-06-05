@@ -30,23 +30,18 @@ public class Solution {
                 tempA=tempA.next;
                 Diff--;
             }
-            while(tempA!=tempB){
-                tempA=tempA.next;
-                tempB=tempB.next;
-            }
-            return tempA;
         }
         else{
             while(Diff<0){
                 tempB=tempB.next;
                 Diff++;
             }
-            while(tempA!=tempB){
+        }
+        while(tempA!=tempB){
                 tempA=tempA.next;
                 tempB=tempB.next;
             }
             return tempA;
         
-        }
     }
 }
