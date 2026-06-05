@@ -8,7 +8,7 @@
  *         next = null;
  *     }
  * }
- */
+ 
 public class Solution {
     public int getLength(ListNode head){
         int len=0;
@@ -43,5 +43,17 @@ public class Solution {
             }
             return tempA;
         
+    }
+}
+*/
+public class Solution {
+    public ListNode getIntersectionNode(ListNode headA, ListNode headB) {
+        ListNode A=headA,B=headB;
+        if(A==null|| B==null) return null;
+        while(A!=B){
+            A=(A==null)?headA:A.next;
+            B=(B==null)?headB:B.next;
+        } 
+        return A;
     }
 }
