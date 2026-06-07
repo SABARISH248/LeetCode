@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1848-minimum-distance-to-the-target-element](https://github.com/SABARISH5099/LeetCode/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1929-concatenation-of-array](https://github.com/SABARISH5099/LeetCode/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SABARISH5099/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2196-create-binary-tree-from-descriptions](https://github.com/SABARISH5099/LeetCode/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/SABARISH5099/LeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2404-most-frequent-even-element](https://github.com/SABARISH5099/LeetCode/tree/master/2404-most-frequent-even-element) |
 | [2574-left-and-right-sum-differences](https://github.com/SABARISH5099/LeetCode/tree/master/2574-left-and-right-sum-differences) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/SABARISH5099/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/SABARISH5099/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SABARISH5099/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2196-create-binary-tree-from-descriptions](https://github.com/SABARISH5099/LeetCode/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2404-most-frequent-even-element](https://github.com/SABARISH5099/LeetCode/tree/master/2404-most-frequent-even-element) |
 ## Dynamic Programming
 |  |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/SABARISH5099/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/SABARISH5099/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/SABARISH5099/LeetCode/tree/master/0101-symmetric-tree) |
+| [2196-create-binary-tree-from-descriptions](https://github.com/SABARISH5099/LeetCode/tree/master/2196-create-binary-tree-from-descriptions) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -225,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/SABARISH5099/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/SABARISH5099/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/SABARISH5099/LeetCode/tree/master/0101-symmetric-tree) |
+| [2196-create-binary-tree-from-descriptions](https://github.com/SABARISH5099/LeetCode/tree/master/2196-create-binary-tree-from-descriptions) |
 ## Database
 |  |
 | ------- |
