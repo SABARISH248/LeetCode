@@ -5,7 +5,7 @@ class Solution {
     }
     
     public int pivotInteger(int n) {
-        for(int i=0;i<=n;i++){
+        for(int i=n/2;i<=n;i++){
             int a= fun(i);
             int b=fun(n)-fun(i-1);
             if(a==b) return i;
