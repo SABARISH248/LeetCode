@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SABARISH5099/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0213-house-robber-ii](https://github.com/SABARISH5099/LeetCode/tree/master/0213-house-robber-ii) |
 | [0877-stone-game](https://github.com/SABARISH5099/LeetCode/tree/master/0877-stone-game) |
+| [1143-longest-common-subsequence](https://github.com/SABARISH5099/LeetCode/tree/master/1143-longest-common-subsequence) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/SABARISH5099/LeetCode/tree/master/0010-regular-expression-matching) |
 | [0014-longest-common-prefix](https://github.com/SABARISH5099/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0389-find-the-difference](https://github.com/SABARISH5099/LeetCode/tree/master/0389-find-the-difference) |
+| [1143-longest-common-subsequence](https://github.com/SABARISH5099/LeetCode/tree/master/1143-longest-common-subsequence) |
 ## Recursion
 |  |
 | ------- |
