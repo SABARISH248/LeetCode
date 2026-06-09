@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/SABARISH5099/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/SABARISH5099/LeetCode/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/SABARISH5099/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0566-reshape-the-matrix](https://github.com/SABARISH5099/LeetCode/tree/master/0566-reshape-the-matrix) |
 | [0643-maximum-average-subarray-i](https://github.com/SABARISH5099/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/SABARISH5099/LeetCode/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/SABARISH5099/LeetCode/tree/master/0682-baseball-game) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/SABARISH5099/LeetCode/tree/master/0566-reshape-the-matrix) |
 | [0682-baseball-game](https://github.com/SABARISH5099/LeetCode/tree/master/0682-baseball-game) |
 | [1518-water-bottles](https://github.com/SABARISH5099/LeetCode/tree/master/1518-water-bottles) |
 | [1929-concatenation-of-array](https://github.com/SABARISH5099/LeetCode/tree/master/1929-concatenation-of-array) |
@@ -322,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/SABARISH5099/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/SABARISH5099/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0566-reshape-the-matrix](https://github.com/SABARISH5099/LeetCode/tree/master/0566-reshape-the-matrix) |
 ## Counting Sort
 |  |
 | ------- |
