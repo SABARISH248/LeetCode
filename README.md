@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/SABARISH5099/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0033-search-in-rotated-sorted-array](https://github.com/SABARISH5099/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/SABARISH5099/LeetCode/tree/master/0035-search-insert-position) |
+| [0039-combination-sum](https://github.com/SABARISH5099/LeetCode/tree/master/0039-combination-sum) |
 | [0053-maximum-subarray](https://github.com/SABARISH5099/LeetCode/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/SABARISH5099/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/SABARISH5099/LeetCode/tree/master/0066-plus-one) |
@@ -340,4 +341,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SABARISH5099/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/SABARISH5099/LeetCode/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
