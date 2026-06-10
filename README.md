@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/SABARISH5099/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/SABARISH5099/LeetCode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/SABARISH5099/LeetCode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/SABARISH5099/LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/SABARISH5099/LeetCode/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1929-concatenation-of-array](https://github.com/SABARISH5099/LeetCode/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SABARISH5099/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/SABARISH5099/LeetCode/tree/master/0877-stone-game) |
 | [1248-count-number-of-nice-subarrays](https://github.com/SABARISH5099/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1518-water-bottles](https://github.com/SABARISH5099/LeetCode/tree/master/1518-water-bottles) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/SABARISH5099/LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1952-three-divisors](https://github.com/SABARISH5099/LeetCode/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SABARISH5099/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2396-strictly-palindromic-number](https://github.com/SABARISH5099/LeetCode/tree/master/2396-strictly-palindromic-number) |
