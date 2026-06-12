@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SABARISH5099/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0242-valid-anagram](https://github.com/SABARISH5099/LeetCode/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/SABARISH5099/LeetCode/tree/master/0389-find-the-difference) |
+| [0459-repeated-substring-pattern](https://github.com/SABARISH5099/LeetCode/tree/master/0459-repeated-substring-pattern) |
 | [0516-longest-palindromic-subsequence](https://github.com/SABARISH5099/LeetCode/tree/master/0516-longest-palindromic-subsequence) |
 | [0709-to-lower-case](https://github.com/SABARISH5099/LeetCode/tree/master/0709-to-lower-case) |
 | [1143-longest-common-subsequence](https://github.com/SABARISH5099/LeetCode/tree/master/1143-longest-common-subsequence) |
@@ -366,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SABARISH5099/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0459-repeated-substring-pattern](https://github.com/SABARISH5099/LeetCode/tree/master/0459-repeated-substring-pattern) |
 ## Backtracking
 |  |
 | ------- |
