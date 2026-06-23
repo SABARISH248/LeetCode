@@ -1,18 +1,21 @@
+import java.util.*;
+
 class Solution {
     public int numJewelsInStones(String jewels, String stones) {
-        char[] j = jewels.toCharArray();
-        int sum=0;
-        for(char c:j){
-            
-            int count = 0;
-            for (int i = 0; i < stones.length(); i++) {
-                if (stones.charAt(i) == c) {
-                    count++;
-                }
-            }
-            sum+=count;
+        HashSet<Character> set = new HashSet<>();
 
+        for (char c : jewels.toCharArray()) {
+            set.add(c);
         }
-        return sum;
+
+        int count = 0;
+
+        for (char c : stones.toCharArray()) {
+            if (set.contains(c)) {
+                count++;
+            }
+        }
+
+        return count;
     }
 }
