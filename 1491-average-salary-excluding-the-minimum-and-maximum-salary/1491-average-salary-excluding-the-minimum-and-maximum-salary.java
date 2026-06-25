@@ -1,20 +1,10 @@
 class Solution {
     public double average(int[] s) {
-        int mini=Integer.MAX_VALUE;
-        int maxi=Integer.MIN_VALUE;
-        for(int i=0;i<s.length;i++){
-            maxi=Math.max(maxi,s[i]);
-            mini=Math.min(mini,s[i]);
-        }
+        Arrays.sort(s);
         double sum=0;
-        double c=0;
-        for(int i=0;i<s.length;i++){
-            if(s[i]!=maxi && s[i]!=mini){
-             sum+=s[i];
-             c++;
-            }
-        }
-        return sum/c;
+        int n=s.length;
+        for(int i=1;i<n-1;i++) sum+=s[i];
+        return sum/(n-2);
 
     }
 }
