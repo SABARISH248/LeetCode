@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/SABARISH5099/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/SABARISH5099/LeetCode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/SABARISH5099/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0016-3sum-closest](https://github.com/SABARISH5099/LeetCode/tree/master/0016-3sum-closest) |
 | [0033-search-in-rotated-sorted-array](https://github.com/SABARISH5099/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/SABARISH5099/LeetCode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/SABARISH5099/LeetCode/tree/master/0039-combination-sum) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/SABARISH5099/LeetCode/tree/master/0011-container-with-most-water) |
+| [0016-3sum-closest](https://github.com/SABARISH5099/LeetCode/tree/master/0016-3sum-closest) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/SABARISH5099/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SABARISH5099/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/SABARISH5099/LeetCode/tree/master/0075-sort-colors) |
@@ -167,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/SABARISH5099/LeetCode/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/SABARISH5099/LeetCode/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/SABARISH5099/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/SABARISH5099/LeetCode/tree/master/0169-majority-element) |
