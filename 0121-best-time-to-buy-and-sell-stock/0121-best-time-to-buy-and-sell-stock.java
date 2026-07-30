@@ -8,8 +8,6 @@ class Solution {
             max=Math.max(max,prices[i]-min);
 
         }
-        
         return max;
-        
     }
 }
