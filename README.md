@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/SABARISH5099/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/SABARISH5099/LeetCode/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/SABARISH5099/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0088-merge-sorted-array](https://github.com/SABARISH248/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/SABARISH5099/LeetCode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SABARISH5099/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/SABARISH5099/LeetCode/tree/master/0134-gas-station) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/SABARISH5099/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SABARISH5099/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/SABARISH5099/LeetCode/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/SABARISH248/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/SABARISH5099/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/SABARISH5099/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/SABARISH5099/LeetCode/tree/master/0148-sort-list) |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/SABARISH5099/LeetCode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/SABARISH5099/LeetCode/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/SABARISH5099/LeetCode/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/SABARISH248/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/SABARISH5099/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/SABARISH5099/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/SABARISH5099/LeetCode/tree/master/0217-contains-duplicate) |
