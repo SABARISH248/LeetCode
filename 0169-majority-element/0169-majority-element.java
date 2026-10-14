@@ -6,7 +6,7 @@ class Solution {
             map.put(num, map.getOrDefault(num, 0) + 1);
 
             // check immediately
-            if(map.get(num) > nums.length / 2) {
+            if(map.get(num) > nums.length/2 ) {
                 return num;
             }
         }
