@@ -519,4 +519,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1015-smallest-integer-divisible-by-k](https://github.com/SABARISH5099/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/SABARISH5099/LeetCode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
