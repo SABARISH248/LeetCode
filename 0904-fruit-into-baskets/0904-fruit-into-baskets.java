@@ -1,6 +1,6 @@
 class Solution {
     public int totalFruit(int[] f) {
-        int l=0,maxlen=0;
+        int l=0,maxi=0;
         HashMap<Integer,Integer> mp = new HashMap<>();
         for(int r=0;r<f.length;r++){
             mp.put(f[r],mp.getOrDefault(f[r],0)+1);
@@ -9,8 +9,11 @@ class Solution {
                 if(mp.get(f[l])==0) mp.remove(f[l]);
                 l++;
             }
-            maxlen=Math.max(maxlen,(r-l+1));
+            maxi=Math.max(maxi,(r-l+1));
         }
-        return maxlen;
+        return maxi;
     }
 }
+
+
+
