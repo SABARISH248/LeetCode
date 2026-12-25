@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2678-number-of-senior-citizens](https://github.com/SABARISH248/LeetCode/tree/master/2678-number-of-senior-citizens) |
 | [2784-check-if-array-is-good](https://github.com/SABARISH248/LeetCode/tree/master/2784-check-if-array-is-good) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/SABARISH5099/LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3745-maximize-expression-of-three-elements](https://github.com/SABARISH248/LeetCode/tree/master/3745-maximize-expression-of-three-elements) |
 ## Hash Table
 |  |
 | ------- |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/SABARISH5099/LeetCode/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/SABARISH5099/LeetCode/tree/master/0881-boats-to-save-people) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/SABARISH248/LeetCode/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [3745-maximize-expression-of-three-elements](https://github.com/SABARISH248/LeetCode/tree/master/3745-maximize-expression-of-three-elements) |
 ## Stack
 |  |
 | ------- |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/SABARISH248/LeetCode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/SABARISH248/LeetCode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2784-check-if-array-is-good](https://github.com/SABARISH248/LeetCode/tree/master/2784-check-if-array-is-good) |
+| [3745-maximize-expression-of-three-elements](https://github.com/SABARISH248/LeetCode/tree/master/3745-maximize-expression-of-three-elements) |
 ## Binary Search
 |  |
 | ------- |
@@ -475,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/SABARISH5099/LeetCode/tree/master/1952-three-divisors) |
+| [3745-maximize-expression-of-three-elements](https://github.com/SABARISH248/LeetCode/tree/master/3745-maximize-expression-of-three-elements) |
 ## Number Theory
 |  |
 | ------- |
