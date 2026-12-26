@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2784-check-if-array-is-good](https://github.com/SABARISH248/LeetCode/tree/master/2784-check-if-array-is-good) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/SABARISH5099/LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3745-maximize-expression-of-three-elements](https://github.com/SABARISH248/LeetCode/tree/master/3745-maximize-expression-of-three-elements) |
+| [3842-toggle-light-bulbs](https://github.com/SABARISH5099/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2196-create-binary-tree-from-descriptions](https://github.com/SABARISH5099/LeetCode/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2404-most-frequent-even-element](https://github.com/SABARISH5099/LeetCode/tree/master/2404-most-frequent-even-element) |
 | [2784-check-if-array-is-good](https://github.com/SABARISH248/LeetCode/tree/master/2784-check-if-array-is-good) |
+| [3842-toggle-light-bulbs](https://github.com/SABARISH5099/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1838-frequency-of-the-most-frequent-element](https://github.com/SABARISH248/LeetCode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2784-check-if-array-is-good](https://github.com/SABARISH248/LeetCode/tree/master/2784-check-if-array-is-good) |
 | [3745-maximize-expression-of-three-elements](https://github.com/SABARISH248/LeetCode/tree/master/3745-maximize-expression-of-three-elements) |
+| [3842-toggle-light-bulbs](https://github.com/SABARISH5099/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -474,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1518-water-bottles](https://github.com/SABARISH5099/LeetCode/tree/master/1518-water-bottles) |
 | [1929-concatenation-of-array](https://github.com/SABARISH5099/LeetCode/tree/master/1929-concatenation-of-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/SABARISH5099/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/SABARISH5099/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Enumeration
 |  |
 | ------- |
